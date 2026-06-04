@@ -45,7 +45,7 @@ Abierto_a: Roles Java en CDMX o remoto
 
 ## 💼 Lo que he construido
 
-🏦 **Plataforma transaccional fintech** — Lideré un equipo de 3 desarrolladores en una plataforma que procesa **+5M de transacciones anuales**, con disponibilidad del **99.9%** y SLA de respuesta menor a 5 segundos.
+🏦 **Plataforma transaccional fintech** — Lideré un equipo de 3 desarrolladores en una plataforma que procesa **+240M de transacciones anuales**, con disponibilidad del **99.9%** y SLA de respuesta menor a 5 segundos.
 
 🚌 **Sistema empresarial end-to-end** — Diseñé, desarrollé y desplegué un sistema ERP, reduciendo tiempos manuales hasta en un **92%** mediante automatización de procesos.
 
